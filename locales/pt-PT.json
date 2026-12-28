@@ -1,0 +1,5 @@
+{
+	"messages": {
+		"turnstile.load_failed": "Não foi possível carregar o widget de verificação humana. Atualize e tente novamente."
+	}
+}

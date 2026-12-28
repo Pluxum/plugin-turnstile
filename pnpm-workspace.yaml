@@ -1,0 +1,5 @@
+minimumReleaseAgeExclude:
+  - '@pluxum/domain@1.0.0-beta.2'
+  - '@pluxum/runtime@1.0.0-beta.2'
+  - '@pluxum/sdk@1.0.0-beta.2'
+  - '@pluxum/ui@1.0.0-beta.2'

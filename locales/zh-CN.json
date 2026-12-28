@@ -1,0 +1,5 @@
+{
+	"messages": {
+		"turnstile.load_failed": "人机验证组件加载失败，请检查网络或刷新重试。"
+	}
+}

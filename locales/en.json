@@ -1,0 +1,5 @@
+{
+	"messages": {
+		"turnstile.load_failed": "Could not load the human verification widget. Refresh and try again."
+	}
+}
